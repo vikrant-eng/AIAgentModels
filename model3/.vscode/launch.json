@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Training (train.py)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/train.py",
+            "console": "integratedTerminal",
+            "python": "${workspaceFolder}/.venv/bin/python",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}"
+            },
+            "args": [
+                "--epochs",
+                "15",
+                "--batch-size",
+                "32",
+                "--lr",
+                "0.0003"
+            ]
+        },
+        {
+            "name": "Run Chat Agent (chat.py)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/chat.py",
+            "console": "integratedTerminal",
+            "python": "${workspaceFolder}/.venv/bin/python"
+        }
+    ]
+}

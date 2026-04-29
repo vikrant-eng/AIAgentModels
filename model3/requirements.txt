@@ -1,0 +1,29 @@
+# ============================================================
+# Multi-Tool AI Agent — Python Dependencies
+# ============================================================
+# Install with:
+#   pip install -r requirements.txt
+#
+# Tested with Python 3.10+
+# ============================================================
+
+# ---- Core Deep Learning ----
+torch>=2.1.0            # PyTorch — Transformer model backend
+torchvision>=0.16.0     # (optional, for future vision tools)
+
+# ---- Numerical / Scientific ----
+numpy>=1.26.0           # Array utilities used in training helpers
+
+# ---- Progress & Logging ----
+tqdm>=4.66.0            # Progress bars for training loops
+colorama>=0.4.6         # Cross-platform terminal colours for CLI
+
+# ---- Serialisation ----
+# (json, pickle, ast are part of Python stdlib — no extra install)
+
+# ---- Development & Testing ----
+pytest>=8.0.0           # Unit test runner
+pytest-cov>=4.1.0       # Coverage reporting
+
+# ---- Optional: faster tokenisation benchmarks ----
+# tokenizers>=0.15.0    # HuggingFace tokenizers (NOT used — custom BPE only)

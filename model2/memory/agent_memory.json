@@ -1,0 +1,36 @@
+{
+  "turns": [
+    {
+      "user_input": "hello",
+      "intent": "chat",
+      "plan": [],
+      "tool_results": [],
+      "response": "I'm not sure how to respond to that.",
+      "tools_used": [],
+      "timestamp": 1777456116.0257516
+    },
+    {
+      "user_input": "add 2 or 5",
+      "intent": "task",
+      "plan": [
+        {
+          "tool": "math",
+          "action": "add",
+          "args": [
+            2,
+            5
+          ],
+          "kwargs": {}
+        }
+      ],
+      "tool_results": [
+        "7.0"
+      ],
+      "response": "The sum of 2 and 5 is 7.0.",
+      "tools_used": [
+        "math"
+      ],
+      "timestamp": 1777456160.3873062
+    }
+  ]
+}
